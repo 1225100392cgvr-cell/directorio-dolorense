@@ -1,0 +1,4 @@
+1|test/negocio_test.dart|lib/dominio/negocio.dart
+2|test/negocios_api_test.dart|lib/datos/negocios_api.dart
+3|test/viewmodel_test.dart|lib/presentacion/negocios_viewmodel.dart
+4|*|

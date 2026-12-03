@@ -1,0 +1,2 @@
+permiso android.permission.INTERNET
+cleartext
