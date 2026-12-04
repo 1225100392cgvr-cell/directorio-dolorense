@@ -99,6 +99,22 @@ La secuencia exacta `[cargando, listo]`, lista vacía, error con mensaje, elimin
 La prueba de integración usa un doble de `server.js` (mismas rutas, códigos y datos) para que las capturas siempre salgan iguales; la captura de la ventana del emulador es la app real conectada a `http://10.0.2.2:3000`.
 
 <!-- APP_INICIO -->
+Capturas tomadas en el emulador de Android con `flutter drive` (prueba de integraci&oacute;n `integration_test/capturas_test.dart`, que recorre la app y toma una foto de cada pantalla).
+
+**La app abierta en el emulador**
+
+<img src="capturas/app/00_emulador.png" width="380">
+
+| | | |
+|:-:|:-:|:-:|
+| <img src="capturas/app/01_lista_de_negocios.png" width="230"><br>Lista de negocios | <img src="capturas/app/02_favorito_marcado.png" width="230"><br>Favorito marcado | <img src="capturas/app/03_nuevo_negocio.png" width="230"><br>Nuevo negocio |
+| <img src="capturas/app/04_negocio_agregado.png" width="230"><br>Negocio agregado | <img src="capturas/app/05_deslizar_para_borrar.png" width="230"><br>Deslizar para borrar | <img src="capturas/app/06_error_sin_conexion.png" width="230"><br>Error sin conexion |
+| <img src="capturas/app/07_lista_vacia.png" width="230"><br>Lista vacia |   |   |
+
+**La prueba de integraci&oacute;n ejecutada desde el cmd**
+
+![Prueba de integraci&oacute;n en el cmd](capturas/app/prueba_integracion_cmd.png)
+
 <!-- APP_FIN -->
 
 ---
